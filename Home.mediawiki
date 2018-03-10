@@ -1,0 +1,7 @@
+Reservoir simulators are important tools of the oil industry and they can facilitate the exploration of oil fields, which can save time and money.
+Among the available Reservoir Simulators, Open Porous Media (OPM)<ref>https://opm-project.org/</ref> is free software developed in a collaborative effort between industry and academic sectors.
+
+
+== References ==
+
+<references />
